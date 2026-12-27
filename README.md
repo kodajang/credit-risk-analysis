@@ -90,10 +90,10 @@ Decisions are documented so the analysis can be reproduced and challenged.
 ## How to reproduce
 
 1. Download `cs-training.csv` from the Kaggle competition page (review its terms; the data is not included in this repo).
-2. Run `sql/01_create_tables.sql` to create the database and the raw table.
+2. Run `SQL/01_create_tables.sql` to create the database and the raw table.
 3. Load the CSV into `loans_raw` (the import wizard in your MySQL client, or `LOAD DATA LOCAL INFILE` with the header row skipped).
-4. Run `sql/02_clean_data.sql`. Expected checks: 150,000 rows in `loans_raw`; 149,999 in `borrowers_clean`; 241 utilization outliers; 269 late-code rows.
-5. Run `sql/03` through `sql/05` to produce the tables above.
+4. Run `SQL/02_clean_data.sql`. Expected checks: 150,000 rows in `loans_raw`; 149,999 in `borrowers_clean`; 241 utilization outliers; 269 late-code rows.
+5. Run `SQL/03` through `SQL/05` to produce the tables above.
 
 ## Method
 
@@ -142,7 +142,7 @@ ORDER BY util_band;
 ```
 credit-risk-analysis/
 ├── README.md
-├── sql/
+├── SQL/
 │   ├── 01_create_tables.sql      database and raw table (safe to re-run)
 │   ├── 02_clean_data.sql         typed and cleaned tables, flags, sanity checks
 │   ├── 03_utilization_bands.sql  default rate, lift, share of defaults
