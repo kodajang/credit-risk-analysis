@@ -3,6 +3,7 @@
 A SQL analysis of a public consumer credit dataset, showing which borrower characteristics are associated with serious delinquency over a two-year window.
 
 **Tools:** MySQL (Workbench), SQL (CTEs, window functions, CASE bands). Python (pandas, matplotlib) charts are planned.
+
 **Data:** [Give Me Some Credit](https://www.kaggle.com/c/GiveMeSomeCredit) (Kaggle), `cs-training` file, 150,000 borrowers. Public data only. No real applicant or employer data is used anywhere in this project.
 
 ---
